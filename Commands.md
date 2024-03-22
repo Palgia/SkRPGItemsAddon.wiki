@@ -1,4 +1,4 @@
-# Using the commandes
+# Using the commands
 
 
 Even though this addon was designed to be primarily used through its API, there is a command to assist you.  
