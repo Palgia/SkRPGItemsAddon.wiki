@@ -24,7 +24,7 @@ Some visual examples:
 [![JhAZDhB.png](https://iili.io/JhAZDhB.png)](https://freeimage.host/fr)
 [![JhAmz3F.png](https://iili.io/JhAmz3F.png)](https://freeimage.host/fr)
 
-## ⚠ **IMPORTANT !**  
+## ⚠ **IMPORTANT**  
 The functions for applying statistics or enhancements do not directly modify the item in the function, but return it:
 
 Do **NOT** do this ❌ `skRPGItemsAddonSetStat(tool of player, "defense", 20)`  
