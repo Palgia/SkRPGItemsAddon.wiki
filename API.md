@@ -81,3 +81,5 @@ The other 20 being the base amount of the statistic.
 
 Accumulating enhancements from different sources displays them separately, as shown in this example:
 [![JhRtpzQ.md.png](https://iili.io/JhRtpzQ.md.png)](https://freeimage.host/i/JhRtpzQ)  
+
+**Please see here to know what to do and what not to do with upgrades**  
